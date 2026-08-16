@@ -1,0 +1,16 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Bucket Analysis",
+      "description": "Auto-generates feature/theme buckets from a product vision and scores each 0-100% against the codebase, with file:line evidence and a prioritized closure plan.",
+      "skills": ["bucket-analysis"]
+    },
+    {
+      "title": "Análisis por Buckets (español)",
+      "description": "Genera automáticamente buckets de funcionalidades/temas a partir de una visión de producto y puntúa cada uno de 0 a 100% contra la base de código, con evidencia archivo:línea y un plan de cierre priorizado.",
+      "skills": ["bucket-analysis-es"]
+    }
+  ]
+}

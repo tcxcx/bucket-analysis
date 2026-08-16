@@ -1,0 +1,9 @@
+{
+  "name": "bucket-analysis",
+  "description": "Analyzes a product vision against a codebase by auto-generating feature/theme buckets and scoring each 0-100% with file:line evidence. Ships in English (bucket-analysis) and Spanish (bucket-analysis-es).",
+  "version": "1.0.0",
+  "author": {
+    "name": "tcxcx"
+  },
+  "license": "MIT"
+}

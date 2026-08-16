@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "bucket-analysis",
+  "description": "Auto-generates feature/theme buckets from a product vision and scores each 0-100% against the codebase, with file:line evidence and a prioritized closure plan. English and Spanish.",
+  "owner": {
+    "name": "tcxcx"
+  },
+  "plugins": [
+    {
+      "name": "bucket-analysis",
+      "description": "Scores how close a codebase is to a product vision's full MVP — auto-derived buckets, grep-able acceptance criteria, evidence-backed scorecard, closure plan. Includes a Spanish translation (bucket-analysis-es).",
+      "source": "./",
+      "category": "code-review"
+    }
+  ]
+}
